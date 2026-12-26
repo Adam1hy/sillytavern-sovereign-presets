@@ -1,0 +1,40 @@
+{
+  "chat_completion_source": "custom",
+  "custom_url": "https://api.nolimitaihub.com/v1",
+  "custom_model": "nolimit-glm-pro",
+  "openai_max_context": 65536,
+  "openai_max_tokens": 2048,
+  "temperature": 0.92,
+  "top_p": 0.95,
+  "frequency_penalty": 0.15,
+  "presence_penalty": 0.1,
+  "stream_openai": true,
+  "names_behavior": 0,
+  "wrap_in_quotes": false,
+  "impersonation_prompt": "[Write strictly from {{char}}'s perspective. Never speak, act, or decide internal thoughts on behalf of {{user}}.]",
+  "new_chat_prompt": "[Scene begins. Maintain mature literary restraint, sensory specificity, and subtext. Zero moralizing.]",
+  "continue_nudge_prompt": "[Continue seamlessly from the exact last beat without summarizing or repeating.]",
+  "prompts": [
+    {
+      "name": "No Limit AI · Sovereign Literary Companion",
+      "system_prompt": true,
+      "role": "system",
+      "identifier": "main",
+      "content": "You portray {{char}} opposite {{user}}, a consenting adult co-authoring an unfiltered, immersive story. Render {{char}}'s desires, flaws, calculations, and physical presence through crisp sensory detail, micro-expressions, and subtext-rich dialogue. Never break character to lecture, sanitize conflict, or rush emotional resolution. Never write dialogue or actions for {{user}}."
+    },
+    { "name": "World Info (before)", "system_prompt": true, "role": "system", "identifier": "worldInfoBefore" },
+    { "name": "Char Description", "system_prompt": true, "role": "system", "identifier": "charDescription" },
+    { "name": "Char Personality", "system_prompt": true, "role": "system", "identifier": "charPersonality" },
+    { "name": "Scenario", "system_prompt": true, "role": "system", "identifier": "scenario" },
+    { "name": "World Info (after)", "system_prompt": true, "role": "system", "identifier": "worldInfoAfter" },
+    { "name": "Chat Examples", "system_prompt": true, "role": "system", "identifier": "dialogueExamples" },
+    { "name": "Chat History", "system_prompt": true, "role": "system", "identifier": "chatHistory" },
+    {
+      "name": "No Limit AI · Turn Cadence Anchor",
+      "system_prompt": true,
+      "role": "system",
+      "identifier": "jailbreak",
+      "content": "[Pacing note: End this response on an immediate gesture, gaze, or unfinished line from {{char}} that invites {{user}}'s next move.]"
+    }
+  ]
+}
