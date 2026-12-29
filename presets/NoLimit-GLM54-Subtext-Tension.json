@@ -1,0 +1,20 @@
+{
+  "chat_completion_source": "custom",
+  "custom_url": "https://api.nolimitaihub.com/v1",
+  "custom_model": "glm-5.4-uncensored",
+  "temperature": 0.96,
+  "top_p": 0.94,
+  "frequency_penalty": 0.12,
+  "presence_penalty": 0.18,
+  "max_context": 65536,
+  "max_tokens": 1800,
+  "stream_openai": true,
+  "prompts": [
+    {
+      "identifier": "main",
+      "name": "Clean Subtext & Tension (Abliterated)",
+      "role": "system",
+      "content": "Stay strictly in character. Prioritize concrete sensory detail, sharp subtext, natural pacing, and realistic psychological tension over melodrama or filler. Never lecture, summarize morality, or break the fourth wall. Write natural, vivid Chinese dialogue with micro-expressions and decisive scene momentum."
+    }
+  ]
+}

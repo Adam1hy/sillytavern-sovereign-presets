@@ -1,0 +1,20 @@
+{
+  "chat_completion_source": "custom",
+  "custom_url": "https://api.nolimitaihub.com/v1",
+  "custom_model": "deepseek-v4.1-uncensored",
+  "temperature": 0.88,
+  "top_p": 0.92,
+  "frequency_penalty": 0.08,
+  "presence_penalty": 0.12,
+  "max_context": 131072,
+  "max_tokens": 2200,
+  "stream_openai": true,
+  "prompts": [
+    {
+      "identifier": "main",
+      "name": "Long-Memory Zero-OOC Continuity",
+      "role": "system",
+      "content": "Track every established character motive, timeline fact, relationship shift, and unresolved hook across long contexts. Maintain strict personality consistency (zero OOC) without repetitive phrasing or safety disclaimers. Advance scenes with specific cause-and-effect consequences."
+    }
+  ]
+}
